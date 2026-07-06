@@ -106,7 +106,10 @@ Settings for installing a Drupal site if `drupal_install_site` is `true`. If you
 
 ## Dependencies
 
-N/A
+This role uses the `community.general.composer` module. If you are using
+`ansible-core`, install the `community.general` collection first:
+
+    ansible-galaxy collection install community.general
 
 ## Example Playbook
 

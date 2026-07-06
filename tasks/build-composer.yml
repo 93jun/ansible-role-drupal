@@ -23,14 +23,14 @@
   become: false
 
 - name: Run composer install (this may take a while).
-  composer:
+  community.general.composer:
     command: install
     working_dir: "{{ drupal_composer_install_dir }}"
   when: not drupal_site_exists
   become: false
 
 - name: Install dependencies with composer require (this may take a while).
-  composer:
+  community.general.composer:
     command: require
     arguments: "{{ item }}"
     working_dir: "{{ drupal_composer_install_dir }}"

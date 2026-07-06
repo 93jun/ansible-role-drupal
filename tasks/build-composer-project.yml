@@ -34,7 +34,7 @@
   when: not drupal_site_exists
 
 - name: Install dependencies with composer require (this may take a while).
-  composer:
+  community.general.composer:
     command: require
     arguments: "{{ item }}"
     working_dir: "{{ drupal_composer_install_dir }}"
